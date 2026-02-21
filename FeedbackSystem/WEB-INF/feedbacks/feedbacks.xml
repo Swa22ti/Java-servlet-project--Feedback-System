@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><feedbacks>
+  <feedback>
+    <student>Ayush</student>
+    <faculty>Ms. Ritu</faculty>
+    <course>ML</course>
+    <rating>2</rating>
+    <comments>na</comments>
+  </feedback>
+  <feedback>
+    <student>Ayush</student>
+    <faculty>Prof. Gupta</faculty>
+    <course>AI</course>
+    <rating>3</rating>
+    <comments>FDFD</comments>
+  </feedback>
+  <feedback>
+    <student>Ayush</student>
+    <faculty>Dr. Sharma</faculty>
+    <course>AI</course>
+    <rating>5</rating>
+    <comments>nice</comments>
+  </feedback>
+<feedback><faculty>Ms. Ritu</faculty><course>ML</course><rating>5</rating><comments>nice</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>AI</course><rating>5</rating><comments>nice</comments></feedback><feedback><faculty>Dr. Sharma</faculty><course>AI</course><rating>4</rating><comments>nn</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>AI</course><rating>5</rating><comments>nn</comments></feedback><feedback><faculty>Ms. Ritu</faculty><course>ML</course><rating>5</rating><comments>htis ois the </comments></feedback><feedback><faculty>Dr. Sharma</faculty><course>CN</course><rating>5</rating><comments>mmm</comments></feedback><feedback><faculty>Dr. Sharma</faculty><course>AI</course><rating>4</rating><comments>lll</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>ML</course><rating>4</rating><comments>na</comments></feedback><feedback><faculty>Dr. Sharma</faculty><course>AI</course><rating>5</rating><comments>nice</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>ML</course><rating>4</rating><comments>had a great expierence</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>ML</course><rating>4</rating><comments>zzz</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>AI</course><rating>5</rating><comments>nice</comments></feedback><feedback><faculty>Prof. Gupta</faculty><course>AI</course><rating>5</rating><comments>nice</comments></feedback></feedbacks>

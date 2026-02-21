@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/feedback"
+           xmlns="http://example.com/feedback"
+           elementFormDefault="qualified">
+
+  <xs:element name="FeedbackRecord">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="StudentId" type="xs:string"/>
+        <xs:element name="Timestamp" type="xs:string"/>
+        <xs:element name="CourseId" type="xs:string"/>
+        <xs:element name="CourseName" type="xs:string"/>
+        <xs:element name="FacultyName" type="xs:string"/>
+        <xs:element name="Ratings">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Question" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="QuestionText" type="xs:string"/>
+                    <xs:element name="Value" type="xs:int"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Comment" type="xs:string" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

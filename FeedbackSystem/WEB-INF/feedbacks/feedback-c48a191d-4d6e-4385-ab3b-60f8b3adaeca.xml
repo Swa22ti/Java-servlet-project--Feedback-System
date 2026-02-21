@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<FeedbackRecord>
+    <StudentId>Ayush</StudentId>
+    <Timestamp>2025-11-06T21:42:34.120912600</Timestamp>
+    <CourseId>1254</CourseId>
+    <CourseName>DAA</CourseName>
+    <FacultyName>DFD</FacultyName>
+    <Ratings>
+        <Question>
+            <QuestionText>Q1</QuestionText>
+            <Value>5</Value>
+        </Question>
+        <Question>
+            <QuestionText>Q2</QuestionText>
+            <Value>4</Value>
+        </Question>
+        <Question>
+            <QuestionText>Q3</QuestionText>
+            <Value>5</Value>
+        </Question>
+    </Ratings>
+    <Comment/>
+</FeedbackRecord>
